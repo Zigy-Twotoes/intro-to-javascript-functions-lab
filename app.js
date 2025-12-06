@@ -283,11 +283,18 @@ Complete the exercise in the space below:
 */
 
 // const numArgs = () => {
-function numArgs () {
-    return arguments.length
+//     return arguments.length
+//     }
+
+// function numArgs () {
+    // return arguments.length
+// }
+
+// console.log('Exercise 12 Result:', numArgs(1, 2, 3, 4));
+
+const numArgs = (...arg) => {
+    return arg.length; 
 }
-
-
-console.log('Exercise 12 Result:', numArgs(1, 2, 3, 4));
+console.log('Exercise 12 Result:', numArgs(1, 2, 3, 4, 5, 6));
 
 
